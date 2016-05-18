@@ -1,6 +1,4 @@
-Welcome to the ReactjsTest wiki!
-
-<!DOCTYPE html>
+`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -69,4 +67,4 @@ Welcome to the ReactjsTest wiki!
     </div>
     <div class="layout_footer">bbbb</div>
 </body>
-</html>
+</html>`
