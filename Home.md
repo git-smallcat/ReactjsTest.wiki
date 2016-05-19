@@ -1,6 +1,6 @@
-`<!DOCTYPE html>
-<html lang="en">
-<head>
+    `<!DOCTYPE html>
+    <html lang="en">
+    <head>
     <meta charset="UTF-8">
     <title>Title</title>
 
@@ -54,8 +54,8 @@
             background-color: yellow;
         }
     </style>
-</head>
-<body>
+    </head>
+    <body>
     <div class="layout_header">1111</div>
     <div class="layout_center">
         <div class="layout_sidebar">
@@ -66,5 +66,5 @@
         </div>
     </div>
     <div class="layout_footer">bbbb</div>
-</body>
-</html>`
+    </body>
+    </html>`
